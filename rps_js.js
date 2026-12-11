@@ -53,7 +53,7 @@ function playRound(humanChoise, computerChoise){
 }
 
 function playGame(playTime){
-    for(let i = 0; i <= playTime; i++){
+    for(let i = 1; i <= playTime; i++){
         rounds++;
         const computerSelection = getComputerChoise();
         const humanSelection = getHumanChoise();
