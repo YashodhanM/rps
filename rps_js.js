@@ -71,4 +71,5 @@ function playGame(playTime){
     return "Your Score: " + humanScore + " & Computer's Score: " + computerScore;
 }
 
-console.log(playGame(5));
+let choiseOfRounds = parseInt(prompt("How many rounds you wanna play?"));
+console.log(playGame(choiseOfRounds));
